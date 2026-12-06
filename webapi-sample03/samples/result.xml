@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Results>
+  <Record><Id>1001</Id><Name>山田太郎</Name><Department>営業部</Department></Record>
+  <Record><Id>1002</Id><Name>鈴木次郎</Name><Department>情報システム部</Department></Record>
+  <Record><Id>1003</Id><Name>佐藤三郎</Name><Department>総務部</Department></Record>
+</Results>
